@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Find Your Buddies — Privacy notice</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #18234b; background: #f2f5ff; line-height: 1.65; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #173dcc; text-underline-offset: .2em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #18234b; outline-offset: 4px; }
+header { background: #2448d8; color: #fff; padding: 2.5rem 1.25rem; }
+header div, main { max-width: 48rem; margin: auto; }
+header p { margin: .5rem 0 0; }
+h1 { margin: 0; font-size: clamp(1.9rem, 6vw, 2.7rem); line-height: 1.2; }
+main { background: #fff; padding: 2rem clamp(1.25rem, 5vw, 3rem) 3rem; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2rem 0 .75rem; }
+h2:first-child { margin-top: 0; }
+p { margin: 0 0 1rem; }
+.meta { border-bottom: 1px solid #d7dff3; padding-bottom: 1.25rem; }
+footer { max-width: 48rem; margin: auto; padding: 1rem 1.25rem 2rem; font-size: .9rem; }
+@media print { body { background: #fff; } header { background: #fff; color: #18234b; } }
+</style>
+</head>
+<body>
+<header><div><h1>Find Your Buddies</h1><p>Privacy notice</p></div></header>
+<main id="notice">
+<article aria-label="Privacy notice">
+<p class="meta">Effective date: 27 November 2026.<br>Operator: Imanuel Rozenberg.<br>Contact: <a href="mailto:imanuelrozenberg@gmail.com">imanuelrozenberg@gmail.com</a></p>
+<p>Find Your Buddies helps people find sports buddies and chat after matching. The first private friends’ beta is for adults aged 18 and over.</p>
+<h2>Information we use</h2>
+<p>We use the account identity information returned when you sign in through Google or, on iPhone where enabled, Apple; the name, home city, sports, bio and photos you provide; connection requests, matches and messages; location for finding nearby Buddies; and reports you submit. We also use limited security and operational information needed to run sign-in, uploads, deletion and recovery.</p>
+<p>The current development database is hosted by Supabase in Frankfurt. Google, Apple and Supabase process information to provide their services; their own privacy terms and technical retention settings also apply. This does not mean every provider operation occurs in that database region.</p>
+<h2>Profiles, messages and safety</h2>
+<p>Eligible signed-in Buddies can see your approved profile name, home city, sports, bio and profile photos. Your sign-in email is not displayed in your Buddy profile. People can send text messages only after matching. The other participant can read the conversation; unmatching or blocking closes contact.</p>
+<p>The app owner reviews submitted public profiles and photos before publication. Edits remain private pending review while the previous approved version stays visible. A basic text filter checks public names and bios. Private chat is not automatically filtered. Reporting and review help address harmful content; this does not mean every harmful message or image will be detected.</p>
+<p>Reports are private and available to the owner for review, not to the reported person. The owner checks the queue daily and aims to respond within 48 hours. This is not an emergency service or a guaranteed response time. We do not add separate chat or photo evidence snapshots as part of report submission.</p>
+<h2>Location</h2>
+<p>Discovery and new connections require location while using the app; approximate access is accepted. The discovery database stores a coarse point for matching, not an exact location in your public profile. Your home city remains separate. There is no background location tracking. Existing chats remain available when location is off.</p>
+<p>You may remain discoverable in your last known area for seven days after using discovery. If the app detects that location permission has been revoked, it hides you. Expired points and timestamps are cleared by scheduled cleanup; expiry also prevents discovery even if cleanup is delayed.</p>
+<h2>Deleting your account</h2>
+<p>You can request deletion from Privacy &amp; safety. Cleanup may take retries; signing out or deleting the app alone does not delete your account.</p>
+<p>Deleting your FYB account removes your account and the shared chats for both participants. We also request removal of your photos. If a photo-removal request has an uncertain outcome, account deletion can finish while a private cleanup task remains. The task contains encrypted file identifiers, not images. We keep it until we can confirm that the storage provider accepted removal of those files; an empty photo inventory alone does not resolve that uncertainty. Provider acceptance can include queued cleanup and does not mean every provider copy is already erased.</p>
+<p>If you used Apple sign-in, we attempt to revoke its retained grant during deletion. If no usable grant can be recovered, FYB account deletion still completes and we explicitly explain that Apple was not automatically disconnected, with <a href="https://support.apple.com/en-us/102571">Apple’s instructions for doing that yourself</a>. Recoverable provider errors require retry; we do not report them as successful revocation.</p>
+<p>A private safety report may remain after account deletion under the retention rule below. Clearing account references does not remove identifying text someone wrote into a report.</p>
+<h2>Retention and recovery</h2>
+<p>Open reports remain until resolved. Resolved reports become eligible for deletion after 30 days and are normally removed in the next healthy hourly cleanup.</p>
+<p>We keep a private one-way hash of each published photo’s file path until account deletion to prevent that path being reused for different content. The hash is not a copy of the photo or its readable path.</p>
+<p>We keep Apple refresh credentials encrypted while an account is active and while a requested Apple disconnection is retrying, and remove each credential after Apple confirms revocation. FYB checks native Apple identity proofs during sign-in without keeping an additional archive. The mobile app does not persist Apple authorization codes or refresh credentials.</p>
+<p>For account-deletion recovery, we keep the necessary job identifiers and timestamps while account deletion is unfinished. Minimal completed receipts contain the request/account UUIDs, original account-creation time, request/completion times and one-way proof hashes; they do not contain names, emails, profile text, photos or messages.</p>
+<p>Access to a completed receipt expires 24 hours after completion; retries do not extend that window. Expired receipt rows are removed by the next healthy scheduled cleanup. Unresolved file-cleanup tasks are separate and can remain beyond that window until resolved. The initiating app keeps the secret recovery proof in encrypted local storage, removes that secret after saving completion, and can retain the minimal confirmation until Done.</p>
+<p>Provider logs, backups and already downloaded device caches have separate technical lifecycles. Deleting live database rows does not instantly remove every provider copy.</p>
+<h2>Your choices and contact</h2>
+<p>You can edit your profile, manage location permission in device settings, unmatch, block, report and request account deletion. For questions or problems with these controls, contact the app owner at <a href="mailto:imanuelrozenberg@gmail.com">imanuelrozenberg@gmail.com</a>.</p>
+</article>
+</main>
+</body>
+</html>
